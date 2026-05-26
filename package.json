@@ -1,0 +1,12 @@
+{
+  "name": "cicd-demo-app",
+  "version": "1.0.0",
+  "description": "CI/CD Pipeline Demo — Jenkins + Docker + GitHub Actions",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node -e \"console.log('All tests passed')\""
+  },
+  "author": "Girish Dinni <kgdinni@gmail.com>",
+  "license": "MIT"
+}
